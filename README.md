@@ -108,6 +108,12 @@ The differences between the strongest models are small and should not be read as
 
 ---
 
+## Known limitations
+
+74.7% of the messages end in a block of emojis, and this block alone predicts the class label with 99.96% accuracy among those messages. Models trained on the data as released can rely on this shortcut, so the reported scores may overestimate performance on real-world messages. We recommend also reporting results with the trailing emoji blocks removed.
+
+---
+
 ## Ethics and intended use
 
 The data were taken from datasets already released publicly by their original authors. No new data were collected from social-media platforms, and no users were contacted. User mentions and URLs are removed during preprocessing, and the dataset contains no user profile information.
